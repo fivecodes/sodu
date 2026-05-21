@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="cell_stroke">1dp</dimen>
+    <dimen name="box_stroke">3dp</dimen>
+    <dimen name="cell_corner_radius">3dp</dimen>
+    <dimen name="number_pad_button_height">54dp</dimen>
+    <dimen name="number_pad_counter_margin">6dp</dimen>
+    <dimen name="number_pad_counter_size">18dp</dimen>
+    <dimen name="number_pad_counter_elevation">2dp</dimen>
+</resources>

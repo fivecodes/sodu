@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">&#x6570;&#x72EC;&#x6E38;&#x620F;</string>
+    <string name="new_game">&#x65B0;&#x6E38;&#x620F;</string>
+    <string name="reset">&#x91CD;&#x7F6E;</string>
+    <string name="check">&#x68C0;&#x67E5;</string>
+    <string name="solve">&#x6C42;&#x89E3;</string>
+    <string name="difficulty_default">&#x96BE;&#x5EA6;: &#x4E00;&#x822C;</string>
+    <string name="difficulty_format">&#x96BE;&#x5EA6;: %1$s</string>
+    <string name="difficulty_easy">&#x7B80;&#x5355;</string>
+    <string name="difficulty_normal">&#x4E00;&#x822C;</string>
+    <string name="difficulty_hard">&#x56F0;&#x96BE;</string>
+    <string name="pick_number">&#x9009;&#x62E9;&#x6570;&#x5B57;</string>
+    <string name="clear_cell">&#x6E05;&#x7A7A;</string>
+    <string name="solved_message">&#x606D;&#x559C;&#xFF0C;&#x6570;&#x72EC;&#x5DF2;&#x5B8C;&#x6210;&#x3002;</string>
+    <string name="victory_title">&#x80DC;&#x5229;&#xFF01;&#x6570;&#x72EC;&#x5B8C;&#x6210;</string>
+    <string name="incorrect_message">&#x5F53;&#x524D;&#x586B;&#x6CD5;&#x4E0D;&#x6B63;&#x786E;&#x3002;</string>
+    <string name="incomplete_message">&#x8FD8;&#x6709;&#x7A7A;&#x683C;&#x672A;&#x586B;&#x5199;&#x3002;</string>
+    <string name="invalid_number">&#x8FD9;&#x4E2A;&#x6570;&#x5B57;&#x4E0D;&#x80FD;&#x653E;&#x5728;&#x8FD9;&#x91CC;&#x3002;</string>
+    <string name="fixed_cell_message">&#x8FD9;&#x4E2A;&#x683C;&#x5B50;&#x662F;&#x9898;&#x76EE;&#x7ED9;&#x5B9A;&#x7684;&#x6570;&#x5B57;&#x3002;</string>
+</resources>
